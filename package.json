@@ -1,0 +1,47 @@
+{
+  "name": "@eyeoverthink/edge-tls-mcp",
+  "version": "1.0.0",
+  "mcpName": "io.github.eyeoverthink/edge-tls-mcp",
+  "type": "module",
+  "description": "Zero-dependency dual-stack IPv4/IPv6 TLS handshake, cert-expiry, DNS/CAA preflight, and Ed25519-signed incident receipt MCP server.",
+  "license": "Apache-2.0",
+  "main": "./src/index.js",
+  "bin": {
+    "edge-tls-mcp": "bin/edge-tls-mcp.js"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "evidence/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "node -e \"console.log('edge-tls-mcp zero-build ESM ready')\"",
+    "test": "node --test \"test/*.test.js\"",
+    "mcp": "node ./bin/edge-tls-mcp.js mcp"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "tls",
+    "ssl",
+    "dns",
+    "caa",
+    "devops",
+    "sre",
+    "ed25519",
+    "zero-dependency"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/eyeoverthink/edge-tls-mcp.git"
+  },
+  "homepage": "https://github.com/eyeoverthink/edge-tls-mcp",
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}

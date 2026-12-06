@@ -1,0 +1,141 @@
+{
+  "ok": true,
+  "verdict": "WARN",
+  "host": "github.com",
+  "port": 443,
+  "blockers": [],
+  "warnings": [
+    "No AAAA (IPv6) record published"
+  ],
+  "snapshot": {
+    "host": "github.com",
+    "port": 443,
+    "verdict": "WARN",
+    "policy": {
+      "minDaysRemaining": 14,
+      "requireIpv6Parity": false,
+      "requireTls13": false
+    },
+    "tlsProbe": {
+      "ok": true,
+      "verdict": "ALLOW",
+      "host": "github.com",
+      "port": 443,
+      "capturedAt": "2026-12-06T09:22:41.500Z",
+      "dns": {
+        "ipv4": [
+          "4.236.95.112"
+        ],
+        "ipv6": []
+      },
+      "parity": "ipv4_only",
+      "probes": [
+        {
+          "ip": "4.236.95.112",
+          "family": 4,
+          "port": 443,
+          "latencyMs": 89,
+          "ok": true,
+          "verdict": "ALLOW",
+          "protocol": "TLSv1.3",
+          "cipher": "TLS_AES_128_GCM_SHA256",
+          "alpnProtocol": null,
+          "authorized": true,
+          "authorizationError": null,
+          "certificate": {
+            "subjectCN": "github.com",
+            "issuerCN": "Sectigo Public Server Authentication CA DV E36",
+            "issuerO": "Sectigo Limited",
+            "validFrom": "Oct 30 00:00:00 2026 GMT",
+            "validTo": "Jan 27 23:59:59 2027 GMT",
+            "daysRemaining": 52,
+            "fingerprint256": "7D:C4:D8:5C:F1:E3:10:97:12:25:BC:9A:92:57:67:90:43:A2:43:D7:0A:3C:C2:A9:1C:C5:D3:89:89:2C:27:76",
+            "sanCount": 2
+          }
+        }
+      ],
+      "reasons": []
+    },
+    "dnsAudit": {
+      "ok": true,
+      "verdict": "WARN",
+      "host": "github.com",
+      "capturedAt": "2026-12-06T09:22:41.430Z",
+      "records": {
+        "A": [
+          "4.236.95.112"
+        ],
+        "AAAA": [],
+        "CAA": [
+          {
+            "critical": 0,
+            "type": "CAA",
+            "issue": "letsencrypt.org"
+          },
+          {
+            "critical": 0,
+            "type": "CAA",
+            "issue": "sectigo.com"
+          },
+          {
+            "critical": 0,
+            "type": "CAA",
+            "issuewild": "digicert.com"
+          },
+          {
+            "critical": 0,
+            "type": "CAA",
+            "issuewild": "letsencrypt.org"
+          },
+          {
+            "critical": 0,
+            "type": "CAA",
+            "issuewild": "sectigo.com"
+          },
+          {
+            "critical": 0,
+            "type": "CAA",
+            "issue": "digicert.com"
+          },
+          {
+            "critical": 0,
+            "type": "CAA",
+            "issue": "globalsign.com"
+          }
+        ],
+        "CNAME": [],
+        "NS": [
+          "dns3.p08.nsone.net",
+          "dns4.p08.nsone.net",
+          "ns-1283.awsdns-32.org",
+          "ns-1707.awsdns-21.co.uk",
+          "ns-421.awsdns-52.com",
+          "ns-520.awsdns-01.net",
+          "dns1.p08.nsone.net",
+          "dns2.p08.nsone.net"
+        ]
+      },
+      "warnings": [
+        "No AAAA (IPv6) record published"
+      ],
+      "blockers": []
+    },
+    "blockers": [],
+    "warnings": [
+      "No AAAA (IPv6) record published"
+    ]
+  },
+  "receipt": {
+    "statement": {
+      "spec": "edge-tls-receipt/1",
+      "issuedAt": "2026-12-06T09:22:41.502Z",
+      "clockStatus": "unattested",
+      "fxId": "fx_206c3a2fcd76",
+      "publicKeyHex": "32349657d2f93fb9e24c291805f47ed158696bf4e057e85b151b21958e9babe7",
+      "deliverableSha256": "eb1138c029a8700a95dd820ec93c7bf1be9d746a88c2c581ffe7c64d8c916864"
+    },
+    "signatureHex": "fb8bddb30237c48997c2c73f4b82e90021a3cc25613133093b1f7aa19572bf179396c93b3ef5508f5cc9f092d6f2095768de9e62fc8912bda88767d6b7d79d01"
+  },
+  "publicKeyHex": "32349657d2f93fb9e24c291805f47ed158696bf4e057e85b151b21958e9babe7",
+  "fxId": "fx_206c3a2fcd76"
+}

@@ -1,0 +1,126 @@
+{
+  "ok": true,
+  "verdict": "WARN",
+  "host": "glama.ai",
+  "port": 443,
+  "blockers": [],
+  "warnings": [
+    "No CAA record restricts certificate issuers (ACME unrestricted)"
+  ],
+  "snapshot": {
+    "host": "glama.ai",
+    "port": 443,
+    "verdict": "WARN",
+    "policy": {
+      "minDaysRemaining": 14,
+      "requireIpv6Parity": false,
+      "requireTls13": false
+    },
+    "tlsProbe": {
+      "ok": true,
+      "verdict": "ALLOW",
+      "host": "glama.ai",
+      "port": 443,
+      "capturedAt": "2026-12-06T09:22:41.245Z",
+      "dns": {
+        "ipv4": [
+          "40.160.65.14"
+        ],
+        "ipv6": [
+          "2604:2dc0:14c:e00::"
+        ]
+      },
+      "parity": "match",
+      "probes": [
+        {
+          "ip": "40.160.65.14",
+          "family": 4,
+          "port": 443,
+          "latencyMs": 203,
+          "ok": true,
+          "verdict": "ALLOW",
+          "protocol": "TLSv1.3",
+          "cipher": "TLS_AES_128_GCM_SHA256",
+          "alpnProtocol": null,
+          "authorized": true,
+          "authorizationError": null,
+          "certificate": {
+            "subjectCN": "glama.ai",
+            "issuerCN": "YE1",
+            "issuerO": "Let's Encrypt",
+            "validFrom": "Nov 24 08:22:05 2026 GMT",
+            "validTo": "Feb 22 08:22:04 2027 GMT",
+            "daysRemaining": 77,
+            "fingerprint256": "6B:07:D3:EF:F5:D0:C7:0F:1B:28:01:B9:45:24:E6:54:73:3C:9A:B2:98:C7:5A:92:C6:33:BB:E2:9A:85:80:3D",
+            "sanCount": 1
+          }
+        },
+        {
+          "ip": "2604:2dc0:14c:e00::",
+          "family": 6,
+          "port": 443,
+          "latencyMs": 189,
+          "ok": true,
+          "verdict": "ALLOW",
+          "protocol": "TLSv1.3",
+          "cipher": "TLS_AES_128_GCM_SHA256",
+          "alpnProtocol": null,
+          "authorized": true,
+          "authorizationError": null,
+          "certificate": {
+            "subjectCN": "glama.ai",
+            "issuerCN": "YE1",
+            "issuerO": "Let's Encrypt",
+            "validFrom": "Nov 24 08:22:05 2026 GMT",
+            "validTo": "Feb 22 08:22:04 2027 GMT",
+            "daysRemaining": 77,
+            "fingerprint256": "6B:07:D3:EF:F5:D0:C7:0F:1B:28:01:B9:45:24:E6:54:73:3C:9A:B2:98:C7:5A:92:C6:33:BB:E2:9A:85:80:3D",
+            "sanCount": 1
+          }
+        }
+      ],
+      "reasons": []
+    },
+    "dnsAudit": {
+      "ok": true,
+      "verdict": "WARN",
+      "host": "glama.ai",
+      "capturedAt": "2026-12-06T09:22:41.051Z",
+      "records": {
+        "A": [
+          "40.160.65.14"
+        ],
+        "AAAA": [
+          "2604:2dc0:14c:e00::"
+        ],
+        "CAA": [],
+        "CNAME": [],
+        "NS": [
+          "isaac.ns.cloudflare.com",
+          "davina.ns.cloudflare.com"
+        ]
+      },
+      "warnings": [
+        "No CAA record restricts certificate issuers (ACME unrestricted)"
+      ],
+      "blockers": []
+    },
+    "blockers": [],
+    "warnings": [
+      "No CAA record restricts certificate issuers (ACME unrestricted)"
+    ]
+  },
+  "receipt": {
+    "statement": {
+      "spec": "edge-tls-receipt/1",
+      "issuedAt": "2026-12-06T09:22:41.246Z",
+      "clockStatus": "unattested",
+      "fxId": "fx_b7399d312f3d",
+      "publicKeyHex": "f52cbb7704f565390f62b06c4514e88f78c6f3ff26513f30824ab74503f6d3e7",
+      "deliverableSha256": "e92a32ac6a32127f3ec0a36124fe39f19cbd1fd19c9b4eb26484041bf4aa4fbd"
+    },
+    "signatureHex": "63c485f01d0a5bbedccb2bfdc095beb38bbcd71c10ddf3a66674b837aa2c7d525914626c2a67a34cfeecd28b9b4ee39a36a8267a1ee0ddccf5e135932dda9f0d"
+  },
+  "publicKeyHex": "f52cbb7704f565390f62b06c4514e88f78c6f3ff26513f30824ab74503f6d3e7",
+  "fxId": "fx_b7399d312f3d"
+}
