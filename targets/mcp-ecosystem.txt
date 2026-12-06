@@ -1,0 +1,13 @@
+# Public AI & MCP Ecosystem Domains (1 polite TLS/DNS handshake per host)
+glama.ai
+registry.modelcontextprotocol.io
+smithery.ai
+mcp.so
+lobehub.com
+github.com
+npmjs.org
+cloudflare.com
+anthropic.com
+openai.com
+huggingface.co
+vercel.com

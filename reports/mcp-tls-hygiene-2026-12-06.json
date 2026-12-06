@@ -1,0 +1,188 @@
+{
+  "summary": {
+    "capturedAt": "2026-12-06T10:00:44.833Z",
+    "totalHosts": 12,
+    "allowCount": 4,
+    "warnCount": 8,
+    "blockCount": 0,
+    "missingCaaCount": 5,
+    "ipv4OnlyCount": 5,
+    "rows": [
+      {
+        "host": "glama.ai",
+        "verdict": "WARN",
+        "protocol": "TLSv1.3",
+        "daysRemaining": 77,
+        "issuer": "Let's Encrypt",
+        "parity": "match",
+        "caaCount": 0,
+        "latencyMs": 192,
+        "blockers": [],
+        "warnings": [
+          "No CAA record restricts certificate issuers (ACME unrestricted)"
+        ]
+      },
+      {
+        "host": "registry.modelcontextprotocol.io",
+        "verdict": "WARN",
+        "protocol": "TLSv1.3",
+        "daysRemaining": 89,
+        "issuer": "Let's Encrypt",
+        "parity": "ipv4_only",
+        "caaCount": 0,
+        "latencyMs": 147,
+        "blockers": [],
+        "warnings": [
+          "No AAAA (IPv6) record published",
+          "No CAA record restricts certificate issuers (ACME unrestricted)"
+        ]
+      },
+      {
+        "host": "smithery.ai",
+        "verdict": "WARN",
+        "protocol": "TLSv1.3",
+        "daysRemaining": 53,
+        "issuer": "Let's Encrypt",
+        "parity": "ipv4_only",
+        "caaCount": 0,
+        "latencyMs": 53,
+        "blockers": [],
+        "warnings": [
+          "No AAAA (IPv6) record published",
+          "No CAA record restricts certificate issuers (ACME unrestricted)"
+        ]
+      },
+      {
+        "host": "mcp.so",
+        "verdict": "WARN",
+        "protocol": "TLSv1.3",
+        "daysRemaining": 72,
+        "issuer": "Google Trust Services",
+        "parity": "match",
+        "caaCount": 0,
+        "latencyMs": 55,
+        "blockers": [],
+        "warnings": [
+          "No CAA record restricts certificate issuers (ACME unrestricted)"
+        ]
+      },
+      {
+        "host": "lobehub.com",
+        "verdict": "ALLOW",
+        "protocol": "TLSv1.3",
+        "daysRemaining": 88,
+        "issuer": "Google Trust Services",
+        "parity": "match",
+        "caaCount": 10,
+        "latencyMs": 46,
+        "blockers": [],
+        "warnings": []
+      },
+      {
+        "host": "github.com",
+        "verdict": "WARN",
+        "protocol": "TLSv1.3",
+        "daysRemaining": 52,
+        "issuer": "Sectigo Limited",
+        "parity": "ipv4_only",
+        "caaCount": 7,
+        "latencyMs": 87,
+        "blockers": [],
+        "warnings": [
+          "No AAAA (IPv6) record published"
+        ]
+      },
+      {
+        "host": "npmjs.org",
+        "verdict": "ALLOW",
+        "protocol": "TLSv1.2",
+        "daysRemaining": 45,
+        "issuer": "Google Trust Services",
+        "parity": "match",
+        "caaCount": 10,
+        "latencyMs": 94,
+        "blockers": [],
+        "warnings": []
+      },
+      {
+        "host": "cloudflare.com",
+        "verdict": "ALLOW",
+        "protocol": "TLSv1.3",
+        "daysRemaining": 57,
+        "issuer": "Google Trust Services",
+        "parity": "match",
+        "caaCount": 11,
+        "latencyMs": 50,
+        "blockers": [],
+        "warnings": []
+      },
+      {
+        "host": "anthropic.com",
+        "verdict": "ALLOW",
+        "protocol": "TLSv1.3",
+        "daysRemaining": 57,
+        "issuer": "Let's Encrypt",
+        "parity": "match",
+        "caaCount": 20,
+        "latencyMs": 99,
+        "blockers": [],
+        "warnings": []
+      },
+      {
+        "host": "openai.com",
+        "verdict": "WARN",
+        "protocol": "TLSv1.3",
+        "daysRemaining": 67,
+        "issuer": "Google Trust Services",
+        "parity": "ipv4_only",
+        "caaCount": 11,
+        "latencyMs": 42,
+        "blockers": [],
+        "warnings": [
+          "No AAAA (IPv6) record published"
+        ]
+      },
+      {
+        "host": "huggingface.co",
+        "verdict": "WARN",
+        "protocol": "TLSv1.3",
+        "daysRemaining": 83,
+        "issuer": "Amazon",
+        "parity": "match",
+        "caaCount": 0,
+        "latencyMs": 51,
+        "blockers": [],
+        "warnings": [
+          "No CAA record restricts certificate issuers (ACME unrestricted)"
+        ]
+      },
+      {
+        "host": "vercel.com",
+        "verdict": "WARN",
+        "protocol": "TLSv1.3",
+        "daysRemaining": 80,
+        "issuer": "Let's Encrypt",
+        "parity": "ipv4_only",
+        "caaCount": 4,
+        "latencyMs": 80,
+        "blockers": [],
+        "warnings": [
+          "No AAAA (IPv6) record published"
+        ]
+      }
+    ]
+  },
+  "receipt": {
+    "statement": {
+      "spec": "edge-tls-receipt/1",
+      "issuedAt": "2026-12-06T10:00:44.833Z",
+      "clockStatus": "unattested",
+      "fxId": "fx_3c459fc49ec7",
+      "publicKeyHex": "6a42bfdd03d83ae5555b1e262a600465fca1b82258b064aca29ad671a7b0cba0",
+      "deliverableSha256": "9024dc1986cfc89d39efe07353f83ff5a70976730ff6238dd44ab64749492656"
+    },
+    "signatureHex": "e5f55e4cab4ad2311c2a7c86c91dde7dbb3f245950c51c9e5e06f273a4980b7238c3fc30358b14e1c9bb4c1c8fb29e0f26595f2939ca67bdd6ddbd683743cb02"
+  },
+  "publicKeyHex": "6a42bfdd03d83ae5555b1e262a600465fca1b82258b064aca29ad671a7b0cba0",
+  "fxId": "fx_3c459fc49ec7"
+}

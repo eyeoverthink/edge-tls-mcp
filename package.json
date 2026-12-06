@@ -1,6 +1,6 @@
 {
   "name": "@eyeoverthink/edge-tls-mcp",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "mcpName": "io.github.eyeoverthink/edge-tls-mcp",
   "type": "module",
   "description": "Zero-dependency dual-stack IPv4/IPv6 TLS handshake, cert-expiry, DNS/CAA preflight, and Ed25519-signed incident receipt MCP server.",
